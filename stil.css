@@ -37,6 +37,18 @@ h3 + p, .izvori { margin-block: .4rem; }
   background: #e8e4de;
 }
 .usporedba td + td { border-left: 2px solid var(--papir); }
+.usporedba .usporedni-primjer img {
+  outline: 2px dashed #705747;
+  outline-offset: 2px;
+}
+.usporedba tr.podrijetlo-primjera td {
+  padding: .15rem .4rem .55rem;
+  font-size: .85rem;
+  line-height: 1.35;
+  color: #493c32;
+  overflow-wrap: anywhere;
+}
+.podrijetlo-primjera span { font-weight: 650; }
 .usporedba a {
   display: flex;
   justify-content: center;
