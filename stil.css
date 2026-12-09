@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  --tekst: #262322;
+  --tise: #584f48;
+  --veza: #753b3c;
+  --papir: #faf8f4;
+  font: 100%/1.5 "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papir); color: var(--tekst); }
+main { max-width: 60rem; margin: auto; padding: 1.4rem clamp(.75rem, 3vw, 2rem) 4rem; }
+a { color: var(--veza); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--veza); outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; font-size: .95rem; }
+header { border-bottom: 2px solid var(--veza); padding: 1.5rem 0 1rem; }
+h1, h2, h3, h4 { font-family: "Iowan Old Style", "Source Serif 4", Georgia, serif; line-height: 1.15; }
+h1 { margin: 0; font-size: clamp(2.15rem, 6vw, 3.75rem); font-weight: 500; }
+header p { margin: .6rem 0 0; }
+h2 { font-size: clamp(1.35rem, 3.2vw, 1.85rem); font-weight: 600; margin: 1.75rem 0 .65rem; }
+h3 { font-size: 1.17rem; margin: 1.2rem 0 .35rem; }
+.zajednica h3, .ustanova { font-size: clamp(1.35rem, 3.2vw, 1.85rem); font-weight: 600; margin: 1.75rem 0 .65rem; }
+.zajednica h4 { font-size: 1.17rem; margin: 1.2rem 0 .35rem; }
+main > h2[id] { margin-block-start: 2rem; }
+.zajednica { scroll-margin-block: 1rem; }
+.zajednica a { text-decoration-thickness: 1px; }
+.zajednica a:hover { text-decoration-thickness: 2px; }
+p { max-width: 76ch; overflow-wrap: anywhere; }
+.nazivi, .izvori { color: var(--tise); }
+h3 + p, .izvori { margin-block: .4rem; }
+.usporedba { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.usporedba th { font-size: 1rem; padding: 1rem .5rem .4rem; font-weight: 600; }
+.usporedba td {
+  width: 50%;
+  padding: clamp(.35rem, 1vw, .75rem);
+  text-align: center;
+  vertical-align: middle;
+  background: #e8e4de;
+}
+.usporedba td + td { border-left: 2px solid var(--papir); }
+.usporedba a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: clamp(13rem, 48vw, 25rem);
+}
+.usporedba img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.dodatne { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.5rem; }
+.dodatne figure { margin: 0; min-width: 0; }
+.dodatne h3 { margin: .25rem 0 .7rem; }
+.dodatne figure > a { display: grid; place-items: center; padding: .5rem; background: #e8e4de; }
+.dodatne img { display: block; width: auto; height: auto; max-width: 100%; max-height: 17rem; }
+.dodatne figcaption p { margin: .55rem 0 0; }
+
+.odjeljci { margin-top: .9rem; gap: .35rem 1rem; }
+.grane { display: block; margin: .85rem 0 1.15rem; color: var(--tise); }
+.grane strong { display: block; font-size: .9rem; }
+.grane a { line-height: 1.65; }
+.ustanova + .zajednica h4 { margin-top: .35rem; }
